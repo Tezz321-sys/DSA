@@ -6,8 +6,8 @@ public class Sortings {
     public static void main(String[] args) 
     {
         int[] arr={14,52,47,3,25,16,95,78};
-//        Selection(arr);
-        bubble(arr);
+        Selection(arr);
+//        bubble(arr);
         // Insertion(arr);
         System.out.println(Arrays.toString(arr));
     }

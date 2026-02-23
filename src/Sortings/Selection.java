@@ -13,6 +13,9 @@ class Selection{
       int max=arr[0];
       for (int i = 1; i <arr.length ; i++)
       {
+          for (int j = 0; j < arr.length; j++) {
+
+          }
        if(arr[i]>arr[max])
        {
 

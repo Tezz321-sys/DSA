@@ -1,0 +1,37 @@
+time complexity
+
+         public statsic int fibbo(int n)
+         {
+         if(n<2)
+         {
+         return n;
+         }
+         else
+         {
+         return fibbo(n-1)+fibbo(n-2);
+         }
+
+         }
+
+what is time complexity?
+
+old pc  =1 million elements in array
+           binary search for non existence element
+           time taken:-10 sec
+
+m1 macbook=same but time taken is 1 sec
+
+****** but both machine have same time complexity ********.
+
+time complexity is not equal to time taken
+
+
+time complexity how time grows with size
+it is function about how time will grow as input grows
+
+o(1)>o(lon n)>o(n)
+
+what do we consider when thinking about complexity
+
+for worst case
+always or large/infinte data
